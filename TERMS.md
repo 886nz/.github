@@ -37,7 +37,7 @@ Everything is provided "as is", run by volunteers, with no guarantee it will wor
 
 ## 8. Enforcement
 
-Admins may remove content, or suspend or ban members who break these terms. To appeal or report a problem, contact an admin. Please don't report sensitive matters in a public issue.
+Admins may remove content, or suspend or ban members who break these terms. To appeal or report a problem, contact an admin on [our Discord](https://discord.gg/zkkkqm6as). Please don't report sensitive matters in a public issue.
 
 ## 9. Changes and law
 
